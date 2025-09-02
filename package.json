@@ -1,0 +1,19 @@
+{
+  "name": "b7web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "zod": "node --import=tsx --watch ./src/zod.ts"
+  },
+  "author": "Alisson",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "zod": "^4.1.5"
+  }
+}
